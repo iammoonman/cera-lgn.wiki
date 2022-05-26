@@ -60,7 +60,7 @@
 ## duplicate_control
 
 - "slots_counts" is necessary, and maintains backwards compatibility with any future features in this flag.  
-- The "r" key denotes the key of the accompanying slot.  
+- "r" denotes the key of the accompanying slot.  
 - "count" represents the number of cards in this sheet. This information is redundant, but passed here to save digging. If there are multiple sheets, use the largest size.  
 - "max_len" represents the number of cards that each pack could take from the control list. In the example below, one pack creates ( 1 x 1 ) = 1 numbers, and 24 packs take ( 1 x 24 ) = 24 numbers.  
 
