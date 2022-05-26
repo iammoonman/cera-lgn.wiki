@@ -4,6 +4,9 @@
 {
     "default_set": "abc",                       <---    // Default set code,
                                                         // listed to save space.
+    "full_name": "Alpha Beta Charlie",          <---    // The full name of the set.
+                                                        // Used by the bot to display
+                                                        // autocomplete options.
     "distros": [
         {
             "slots": { "c": 9, "u": 3, "r": 1, "f": 1 },// Identifies which slots and
