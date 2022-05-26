@@ -52,8 +52,8 @@
         "f": { "flags": [ "foil" ], ... }       <---    // All of the cards will be foiled.
     },
     "flag_data": {
-        "duplicate_control": { ... },                   // Consult the wiki page
-        "sequenced"        : { ... }                    // for future flag options.
+        "duplicate_control": { ... },                   // See below for flag_data
+        "sequenced"        : { ... }                    // structure and information on flags.
     }
 }
 ```
