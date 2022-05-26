@@ -13,7 +13,8 @@ Sets with files under this umbrella are contained in packcreator/setjson. I'd ra
 
 ### V3
 
-The third version of the pack generation algorithm is boilerplate heavy but consistent. Most fields are explicitly named to prevent confusion and help human readability, which had been a goal for V2. V3 supports individual and generalized set fields, an aggressive duplicate rare prevention system, and pushes the generalizations for each sheet to their limits.
+The third version of the pack generation algorithm is boilerplate heavy but consistent. Most fields are explicitly named to prevent confusion and help human readability, which had been a goal for V2. V3 supports individual and generalized set fields, an aggressive duplicate rare prevention system, and pushes the generalizations for each sheet to their limits.  
+Sets with files under this umbrella are contained in packcreator/sj3.
 
 ## Glintwing / drafthandler
 
