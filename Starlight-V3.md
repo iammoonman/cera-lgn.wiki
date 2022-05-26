@@ -65,7 +65,7 @@
 - "max_len" represents the number of cards that each pack could take from the control list. In the example below, one pack creates ( 1 x 1 ) = 1 numbers, and 24 packs take ( 1 x 24 ) = 24 numbers.  
 
 All this data is used to create a sequence of non-overlapping random indices which will pull from whatever sheet is chosen from the slot indicated with the key.  
-Multiple slots may use duplicate control. Simply add their keys to the "slots_counts" object.
+Multiple slots may use duplicate control independent of one another. Simply add their keys to the "slots_counts" object.
 
 ```
 "duplicate_control": {
