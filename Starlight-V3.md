@@ -59,7 +59,7 @@
 
 ## foil
 
-This flag has no flag data. Just add it to the "flags" list. Each card drawn from the slot will be foiled.
+This flag has no flag data. Just add it to the "flags" list in a slot. Each card drawn from that slot will be foiled.
 
 ## duplicate_control
 
