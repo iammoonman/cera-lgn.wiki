@@ -8,4 +8,8 @@
 
 ## Glintwing / drafthandler
 
+### draft_class
+
+### tourney_class
+
 ## Future features
