@@ -1,86 +1,40 @@
 # V3 Set File Structure
 
-```
-{
-    "default_set": "abc",                       <---    // Default set code,
-                                                        // listed to save space.
-    "full_name": "Alpha Beta Charlie",          <---    // The full name of the set.
-                                                        // Used by the bot to display
-                                                        // autocomplete options.
-    "distros": [
-        {
-            "slots": { "c": 9, "u": 3, "r": 1, "f": 1 },// Identifies which slots and
-                                                        // how many cards from that slot
-                                                        // will be taken.
-            "drops": [
-                { "slot": "c", "key": "b", "count": 1 } // Identifies the slot and sheet key
-                                                        // for cards dropped to make room
-                                                        // for other slots.
-            ],
-            "freq": 1.0                         <---    // The odds that this outline will
-                                                        // be chosen for the pack.
-        },
-        { ... }
-    ],
-    "slots": {
-        "c": {
-            "flags": [],                                // Identifies control options for
-                                                        // the slot, if any.
-            "options": [
-                {
-                    "struct": {"a": 1, "b": 2},         // This layout takes one card from
-                                                        // the slot's "a" sheet and two
-                                                        // from the "b" sheet.
-                    "freq"  : 0.9
-                },
-                { ... }
-            ],
-            "sheets": {
-                "a": [                          <---    // Contains the "a" sheet, in order.
-                    [ "1", "def" ],             <---    // The first is collector number,
-                                                        // the second is the set code.
-                                                        // These two combined identify any
-                                                        // unique Magic card.
-                      "2"                       <---    // A lone string will use the
-                                                        // default set code above.
-                ],
-                "b": [ ... ]
-            }
-        },
-        "u": { ... },
-        "r": { ... },
-        "f": { "flags": [ "foil" ], ... }       <---    // All of the cards will be foiled.
-    },
-    "flag_data": {
-        "duplicate_control": { ... },                   // See below for flag_data
-        "sequenced"        : { ... }                    // structure and information on flags.
-    }
-}
-```
-
-# flag_data
-
-## foil
-
-This flag has no flag data. Just add it to the "flags" list in a slot. Each card drawn from that slot will be foiled.
-
-## duplicate_control
-
-- "slots_counts" is necessary, and maintains backwards compatibility with any future features in this flag.  
-- "r" denotes the key of the accompanying slot.  
-- "count" represents the number of cards in this sheet. This information is redundant, but passed here to save digging. If there are multiple sheets, use the largest size.  
-- "max_len" represents the number of cards that each pack could take from the control list.  
-
-In the example below, one pack creates ( 1 x 1 ) = 1 numbers, and 24 packs create ( 1 x 24 ) = 24 numbers, in a range of ( 0, 59 ) inclusive, representing the length of the sheet.  
-
-All this data is used to create a sequence of non-overlapping random indices which will pull from whatever sheet is chosen from the slot indicated with the key.  
-Multiple slots may use duplicate control independent of one another. Simply add their keys to the "slots_counts" object, and add "duplicate_control" to each slot which uses this feature.
-
-```
-"duplicate_control": {
-	"slots_counts": { "r": {"count": 60, "max_length": 1} }
-}
-```
+## ```"default_set": "abc",```
+This field identifies the set code for any entries in any sheet which are just a string. This saves some space.
+## ```"full_name": "Alpha Beta Charlie",```
+This field helps to identify the set by name. It's not used for anything currently.
+## ```"distros": [ {```
+### ```"slots": [ { "c": 9, "u": 3, "r": 1, "f": 1 }, ]```
+Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than to keep semantic track of how many cards should be in a pack.
+### ```"drops": [ { "slot": "c", "key": "b", "count": 1 }, ]```
+Each object in this list reduces the cards taken from given sheet in the given slot by 1.
+### ```"freq": 1.0```
+How often this distro is chosen, relative to others. To make it easy, make sure the sum of this field across all distros equals 1.
+## ```}, ],```
+## ```"slots": {```
+A slot contains all the information to add cards to the pack.
+### ```"c": {```
+Each key should be unique.
+#### ```"flags": [],```
+Flags identify which slots use the flag data at the bottom of the file.  
+The two active flags currently are ``foil`` and ``duplicate_control``.
+#### ```"options": [ {"struct": {"a": 1, "b": 2}, "freq": 0.9}, ]```
+An option identifies exactly how many cards from which of this slot's sheets are added to the pack.  
+Keep things simple, and make sure these freq fields also sum to 1.
+#### ```"sheets": { "a": [[ "1", "def" ],"2"], "b": [ ... ] }```
+Sheets are lists of card data in either the form of a list, where the first entry is the collector number as a string and the second entry is the set code as a string, or just a string collector number. If it's a string, the set code is assumed to be the default set code from above.
+### ```},```
+### ```"u": { ... },```
+### ```"r": { ... },```
+### ```"f": { "flags": [ "foil" ], ... }```
+## ``` }, ```
+## ```"flag_data": {```
+### ```"duplicate_control": { "r": {"count": 60, "max_length": 1} },```
+When the alg chooses cards, it will select ```"max_length"``` cards from a pre-generated set of numbers of range ```( 0 - 59 )```. This index is used to choose cards from the ```"r"``` slot's sheets as it adds cards to the pack. The indexes are chosen to prevent the same index from coming up more than once or twice when generating multiple packs at the same time.
+### ```"sequenced": { ... }```
+This flag is in development. It will provide ways to control the order of chosen options as they appear in a booster box.
+## ```}```
 # New sets
 To add or edit a set in this project:
 1. Open a pull request to this repo.
