@@ -85,6 +85,7 @@ Multiple slots may use duplicate control independent of one another. Simply add 
 To add or edit a set in this project:
 1. Open a pull request to this repo.
     - Use the set_template_3.json file and this wiki page as guides.
+    - Check out this repo's [GitHub Pages site](https://iammoonman.github.io/cera/) for a GUI to visualize your sheets.
     - Put the new or edited file in the packcreator/sj3 folder.
     - Make no other changes to the repo.
 2. In the PR, describe the following:
