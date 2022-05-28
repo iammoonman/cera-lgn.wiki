@@ -1,17 +1,21 @@
 # V3 Set File Structure
+The V3 structure has five parts. The ``default_set``, ``full_name``, ``distros``, ``slots``, and the ``flag_data``.
 
 ## ```"default_set": "abc",```
 This field identifies the set code for any entries in any sheet which are just a string. This saves some space.
 ## ```"full_name": "Alpha Beta Charlie",```
 This field helps to identify the set by name. It's not used for anything currently.
-## ```"distros": [ {```
+## ```"distros": [```
+### ```{```
 ### ```"slots": [ { "c": 9, "u": 3, "r": 1, "f": 1 }, ]```
 Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than to keep semantic track of how many cards should be in a pack.
 ### ```"drops": [ { "slot": "c", "key": "b", "count": 1 }, ]```
 Each object in this list reduces the cards taken from given sheet in the given slot by 1.
 ### ```"freq": 1.0```
 How often this distro is chosen, relative to others. To make it easy, make sure the sum of this field across all distros equals 1.
-## ```}, ],```
+### ```},```
+There can be as many or as few distros as necessary. Usually, a set will have one distro for a pack with no foils, and one for a pack with a foil.
+## ```],```
 ## ```"slots": {```
 A slot contains all the information to add cards to the pack.
 ### ```"c": {```
