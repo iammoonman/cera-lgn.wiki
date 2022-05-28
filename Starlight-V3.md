@@ -1,5 +1,5 @@
 # V3 Set File Structure
-The V3 structure has five parts. The ``default_set``, ``full_name``, ``distros``, ``slots``, and the ``flag_data``.
+The V3 structure has five root entries. The ``default_set``, ``full_name``, ``distros``, ``slots``, and the ``flag_data``.
 
 ## ```"default_set": "abc",```
 This field identifies the set code for any entries in any sheet which are just a string. This saves some space.
