@@ -25,9 +25,12 @@ Keep things simple, and make sure these freq fields also sum to 1.
 #### ```"sheets": { "a": [[ "1", "def" ],"2"], "b": [ ... ] }```
 Sheets are lists of card data in either the form of a list, where the first entry is the collector number as a string and the second entry is the set code as a string, or just a string collector number. If it's a string, the set code is assumed to be the default set code from above.
 ### ```},```
-### ```"u": { ... },```
-### ```"r": { ... },```
-### ```"f": { "flags": [ "foil" ], ... }```
+```
+"u": { ... }, 
+"r": { ... }, 
+"f": { "flags": [ "foil" ], ... }
+```
+There can be as many or as few slots as necessary, and they do not have to follow the names of these slots.
 ## ``` }, ```
 ## ```"flag_data": {```
 ### ```"duplicate_control": { "r": {"count": 60, "max_length": 1} },```
