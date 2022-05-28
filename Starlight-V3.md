@@ -6,6 +6,7 @@ This field identifies the set code for any entries in any sheet which are just a
 ## ```"full_name": "Alpha Beta Charlie",```
 This field helps to identify the set by name. It's not used for anything currently.
 ## ```"distros": [```
+A distro sets out the structure of the slots called to add cards to the pack. One of them is chosen from this list for each pack.
 ### ```{```
 ### ```"slots": [ { "c": 9, "u": 3, "r": 1, "f": 1 }, ]```
 Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than to keep semantic track of how many cards should be in a pack.
@@ -17,7 +18,7 @@ How often this distro is chosen, relative to others. To make it easy, make sure 
 There can be as many or as few distros as necessary. Usually, a set will have one distro for a pack with no foils, and one for a pack with a foil.
 ## ```],```
 ## ```"slots": {```
-A slot contains all the information to add cards to the pack.
+A slot contains all the information to add cards to the pack, including how many cards are added when it is invoked.
 ### ```"c": {```
 Each key should be unique.
 #### ```"flags": [],```
