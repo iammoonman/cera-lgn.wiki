@@ -99,20 +99,20 @@ To add or edit a set in this project:
 
 1. Open a pull request to this repo.
 
-    - Use the set_template_3.json file and this wiki page as guides.
+    - Use the set_template_3.json file and this wiki page as guides.
 
-    - Check out this repo's [GitHub Pages site](https://iammoonman.github.io/cera/) for a GUI to visualize your sheets.
+    - Check out this repo's [GitHub Pages site](https://iammoonman.github.io/cera/) for a GUI to visualize your sheets.
 
-    - Put the new or edited file in the packcreator/sj3 folder.
+    - Put the new or edited file in the packcreator/sj3 folder.
 
-    - Make no other changes to the repo.
+    - Make no other changes to the repo.
 
 2. In the PR, describe the following:
 
-    - What set or part of a set you're editing or adding.
+    - What set or part of a set you're editing or adding.
 
-    - The sources for each individual sheet and any pack information, including yourself if you made some parts up.  
+    - The sources for each individual sheet and any pack information, including yourself if you made some parts up.  
 
-        - There is no problem with making stuff up in your custom set file, except in the case of files representing official Magic sets.
+        - There is no problem with making stuff up in your custom set file, except in the case of files representing official Magic sets.
 
-    - What makes your new set great, if you're making a new set.
+    - What makes your new set great, if you're making a new set.
