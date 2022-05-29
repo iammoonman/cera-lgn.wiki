@@ -2,9 +2,9 @@
 ## Opening a draft event
 Use the command ``/draft`` while the bot is online. There are four options.  
 ``title`` is the name of the draft event. This can be something like "Ravnica Chaos Draft" or "Fun Times on Thursday".  
-``tag`` categorizes your draft. If you want to add or remove your tag, open a PR. In the future, this will be easier.  
+``tag`` categorizes your draft. If you want to add or remove your tag, open a PR.  
 ``desc`` is a short description of your draft. Use it to advertise, to talk about the special rules, whatever. Be brief.  
-``rounds`` selects how many rounds you expect to play. A normal draft has three rounds.  
+``rounds`` selects how many rounds you expect to play. A normal draft has three rounds, and is the default if you do not enter a number.  
 ## Signing up
 Once the draft message is posted, any joining players should click the green ``JOIN`` button.  
 If they wish to drop before it begins, they can click ``DROP``. The host cannot drop.  
