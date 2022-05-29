@@ -98,7 +98,7 @@ This flag is in development. It will provide ways to control the order of chosen
 To add or edit a set in this project:
 
 1. Open a pull request to this repo.
-    - Use the name ``starlight/<set_code>``, replacing ``<set_code`` with an acronym for the set.
+    - Use the name ``starlight/<set_code>``, replacing ``<set_code>`` with an acronym for the set.
         - When making a custom set, be sure that the code doesn't overlap with another set and is future proof against official sets.
 
     - Use the set_template_3.json file and this wiki page as guides.
