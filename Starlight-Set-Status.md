@@ -1,4 +1,3 @@
-## Overview
 This page contains information on the status of each official set.  
 If a set is using the V2 file structure, it will have ``V2`` next to it. Same for ``V3``.  
 ``BRANCHED`` means that the set is in the process of being created or researched under an open Pull Request, and is not available for packs.  
