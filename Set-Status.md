@@ -1,4 +1,4 @@
-# V2
+# Standard
  - [x] Mirage
  - [x] Visions
  - [x] Fifth Edition
