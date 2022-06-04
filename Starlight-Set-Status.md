@@ -1,120 +1,124 @@
 # Standard
- - [x] Mirage
- - [x] Visions
- - [x] Fifth Edition
- - [x] Weatherlight
- - [x] Tempest
- - [x] Stronghold
- - [ ] Exodus
- - [ ] Urza's Saga
- - [ ] Urza's Legacy
- - [ ] Sixth Edition
- - [x] Urza's Destiny
- - [ ] Mercadian Masques
- - [ ] Nemesis
- - [ ] Prophecy
- - [ ] Invasion
- - [ ] Planeshift
- - [ ] Seventh Edition
- - [ ] Apocalypse
- - [ ] Odyssey
- - [ ] Torment
- - [ ] Judgement
- - [ ] Onslaught
- - [ ] Legions
- - [ ] Scourge
- - [ ] Eighth Edition
- - [ ] Mirrodin
- - [ ] Darksteel
- - [ ] Fifth Dawn
- - [ ] Champions of Kamigawa
- - [ ] Betrayers of Kamigawa
- - [ ] Saviors of Kamigawa
- - [ ] Ninth Edition
- - [ ] Ravnica: City of Guilds
- - [ ] Guildpact
- - [ ] Dissension
- - [ ] Coldsnap
- - [ ] Time Spiral
- - [ ] Planar Chaos
- - [ ] Future Sight
- - [ ] Tenth Edition
- - [ ] Lorwyn
- - [ ] Morningtide
- - [ ] Shadowmoor
- - [ ] Eventide
- - [ ] Shards of Alara
- - [ ] Conflux
- - [ ] Alara Reborn
- - [ ] Magic 2010
- - [ ] Zendikar
- - [ ] Worldwake
- - [ ] Rise of the Eldrazi
- - [ ] Magic 2011
- - [ ] Scars of Mirrodin
- - [ ] Mirrodin Besieged
- - [ ] New Phyrexia
- - [ ] Magic 2012
- - [ ] Innistrad
- - [x] Dark Ascension
- - [ ] Avacyn Restored
- - [ ] Magic 2013
- - [x] Return to Ravnica
- - [x] Gatecrash
- - [x] Dragon's Maze
- - [x] Magic 2014
- - [x] Theros
- - [x] Born of the Gods
- - [x] Journey into Nyx
- - [x] Magic 2015
- - [x] Khans of Tarkir
- - [x] Fate Reforged
- - [x] Dragons of Tarkir
- - [x] Magic Origins
- - [x] Battle for Zendikar
- - [x] Oath of the Gatewatch
- - [x] Shadows over Innistrad
- - [x] Eldrich Moon
- - [x] Kaladesh
- - [x] Aether Revolt
- - [x] Amonkhet
- - [x] Hour of Devastation
- - [x] Ixalan
- - [x] Rivals of Ixalan
- - [x] Dominaria
- - [x] Core Set 2019
- - [x] Guilds of Ravnica
- - [x] Ravnica Allegiance
- - [x] War of the Spark
- - [x] Core Set 2020
- - [x] Throne of Eldraine
- - [x] Theros Beyond Death
- - [x] Ikoria: Lair of Behemoths
- - [x] Core Set 2021
- - [x] Zendikar Rising
- - [x] Kaldheim
- - [x] Strixhaven: School of Mages
- - [x] Adventures in the Forgotten Realms
- - [x] Innistrad: Midnight Hunt
- - [x] Innistrad: Crimson Vow
- - [x] Kamigawa: Neon Dynasty
- - [x] Streets of New Capenna
+ | Set | V2 Status | V3 Status | File Status |
+ | :----- | :--: | :--: | :--: |
+ | Mirage | V2 |  | |
+ | Visions | V2 |  | |
+ | Fifth Edition | V2 |  | |
+ | Weatherlight | V2 |  | INACCURATE |
+ | Tempest | V2 |  | INACCURATE |
+ | Stronghold | V2 |  | INACCURATE |
+ | Exodus | | | |
+ | Urza's Saga | | | |
+ | Urza's Legacy | | | |
+ | Sixth Edition | | | |
+ | Urza's Destiny | V2 |  | |
+ | Mercadian Masques | | | |
+ | Nemesis | | | |
+ | Prophecy | | | |
+ | Invasion | | | |
+ | Planeshift | | | |
+ | Seventh Edition | | | |
+ | Apocalypse | | | |
+ | Odyssey | | | |
+ | Torment | | | |
+ | Judgement | | | |
+ | Onslaught | | | |
+ | Legions | | | |
+ | Scourge | | | |
+ | Eighth Edition | | | |
+ | Mirrodin | | | |
+ | Darksteel | | | |
+ | Fifth Dawn | | | |
+ | Champions of Kamigawa | | | |
+ | Betrayers of Kamigawa | | | |
+ | Saviors of Kamigawa | | | |
+ | Ninth Edition | | | |
+ | Ravnica: City of Guilds | | | |
+ | Guildpact | | | |
+ | Dissension | | | |
+ | Coldsnap | | | |
+ | Time Spiral | | | |
+ | Planar Chaos | | | |
+ | Future Sight | | | |
+ | Tenth Edition | | | |
+ | Lorwyn | | | |
+ | Morningtide | | | |
+ | Shadowmoor | | | |
+ | Eventide | | | |
+ | Shards of Alara | | | |
+ | Conflux | | | |
+ | Alara Reborn | | | |
+ | Magic 2010 | | | |
+ | Zendikar | | | |
+ | Worldwake | | | |
+ | Rise of the Eldrazi | | | |
+ | Magic 2011 | | | |
+ | Scars of Mirrodin | | | |
+ | Mirrodin Besieged | | | |
+ | New Phyrexia | | | |
+ | Magic 2012 | | | |
+ | Innistrad | | | |
+ | Dark Ascension | V2 |  | |
+ | Avacyn Restored | | | |
+ | Magic 2013 | | | |
+ | Return to Ravnica | V2 |  | |
+ | Gatecrash | V2 |  | |
+ | Dragon's Maze | V2 |  | |
+ | Magic 2014 | V2 |  | |
+ | Theros | V2 |  | |
+ | Born of the Gods | V2 |  | |
+ | Journey into Nyx | V2 |  | |
+ | Magic 2015 | V2 |  | |
+ | Khans of Tarkir | V2 |  | |
+ | Fate Reforged | V2 |  | |
+ | Dragons of Tarkir | V2 |  | |
+ | Magic Origins | V2 |  | |
+ | Battle for Zendikar | V2 |  | |
+ | Oath of the Gatewatch | V2 |  | |
+ | Shadows over Innistrad | V2 |  | |
+ | Eldrich Moon | V2 |  | |
+ | Kaladesh | V2 |  | |
+ | Aether Revolt | V2 |  | |
+ | Amonkhet | V2 |  | |
+ | Hour of Devastation | V2 |  | |
+ | Ixalan | V2 |  | |
+ | Rivals of Ixalan | V2 |  | |
+ | Dominaria | V2 |  | |
+ | Core Set 2019 | V2 |  | |
+ | Guilds of Ravnica | V2 |  | |
+ | Ravnica Allegiance | V2 |  | |
+ | War of the Spark | V2 |  | |
+ | Core Set 2020 | V2 |  | |
+ | Throne of Eldraine | V2 |  | |
+ | Theros Beyond Death | V2 |  | |
+ | Ikoria: Lair of Behemoths | V2 |  | |
+ | Core Set 2021 | V2 |  | |
+ | Zendikar Rising | V2 |  | |
+ | Kaldheim | V2 |  | |
+ | Strixhaven: School of Mages | V2 |  | |
+ | Adventures in the Forgotten Realms | V2 | V3 | |
+ | Innistrad: Midnight Hunt | V2 |  | |
+ | Innistrad: Crimson Vow | V2 |  | |
+ | Kamigawa: Neon Dynasty | V2 |  | |
+ | Streets of New Capenna | V2 |  | |
 # Supplemental
- - [ ] Conspiracy
- - [ ] Conspiracy: Take the Crown
- - [ ] Battlebond
- - [x] Modern Horizons
- - [ ] Jumpstart
- - [ ] Commander Legends
- - [x] Modern Horizons 2
- - [ ] Innistrad: Double Feature
- - [ ] Commander Legends: Battle for Baldur's Gate
- - [x] Modern Masters
- - [ ] Modern Masters 2015
- - [x] Eternal Masters
- - [ ] Modern Masters 2017
- - [ ] Iconic Masters
- - [ ] Masters 25
- - [ ] Ultimate Masters
- - [ ] Mystery Booster
- - [ ] Double Masters
+ | Set | V2 Status | V3 Status | File Status |
+ | :----- | :--: | :--: | :--: |
+ | Conspiracy | | |
+ | Conspiracy: Take the Crown | | |
+ | Battlebond | | |
+ | Modern Horizons | V2 |  |
+ | Jumpstart | | |
+ | Commander Legends | | |
+ | Modern Horizons 2 | V2 |  |
+ | Innistrad: Double Feature | | |
+ | Commander Legends: Battle for Baldur's Gate | | |
+ | Modern Masters | V2 |  |
+ | Modern Masters 2015 | | |
+ | Eternal Masters | V2 |  |
+ | Modern Masters 2017 | | |
+ | Iconic Masters | | |
+ | Masters 25 | | |
+ | Ultimate Masters | | |
+ | Mystery Booster | | |
+ | Double Masters | | |
