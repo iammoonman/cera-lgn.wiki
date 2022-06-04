@@ -1,27 +1,101 @@
 # V2
  - [x] Mirage
  - [x] Visions
+ - [x] Fifth Edition
  - [x] Weatherlight
  - [x] Tempest
  - [x] Stronghold
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
- - [ ] A
+ - [ ] Exodus
+ - [ ] Urza's Saga
+ - [ ] Urza's Legacy
+ - [ ] Sixth Edition
+ - [x] Urza's Destiny
+ - [ ] Mercadian Masques
+ - [ ] Nemesis
+ - [ ] Prophecy
+ - [ ] Invasion
+ - [ ] Planeshift
+ - [ ] Seventh Edition
+ - [ ] Apocalypse
+ - [ ] Odyssey
+ - [ ] Torment
+ - [ ] Judgement
+ - [ ] Onslaught
+ - [ ] Legions
+ - [ ] Scourge
+ - [ ] Eighth Edition
+ - [ ] Mirrodin
+ - [ ] Darksteel
+ - [ ] Fifth Dawn
+ - [ ] Champions of Kamigawa
+ - [ ] Betrayers of Kamigawa
+ - [ ] Saviors of Kamigawa
+ - [ ] Ninth Edition
+ - [ ] Ravnica: City of Guilds
+ - [ ] Guildpact
+ - [ ] Dissension
+ - [ ] Coldsnap
+ - [ ] Time Spiral
+ - [ ] Planar Chaos
+ - [ ] Future Sight
+ - [ ] Tenth Edition
+ - [ ] Lorwyn
+ - [ ] Morningtide
+ - [ ] Shadowmoor
+ - [ ] Eventide
+ - [ ] Shards of Alara
+ - [ ] Conflux
+ - [ ] Alara Reborn
+ - [ ] Magic 2010
+ - [ ] Zendikar
+ - [ ] Worldwake
+ - [ ] Rise of the Eldrazi
+ - [ ] Magic 2011
+ - [ ] Scars of Mirrodin
+ - [ ] Mirrodin Besieged
+ - [ ] New Phyrexia
+ - [ ] Magic 2012
+ - [ ] Innistrad
+ - [x] Dark Ascension
+ - [ ] Avacyn Restored
+ - [ ] Magic 2013
+ - [x] Return to Ravnica
+ - [x] Gatecrash
+ - [x] Dragon's Maze
+ - [x] Magic 2014
+ - [x] Theros
+ - [x] Born of the Gods
+ - [x] Journey into Nyx
+ - [x] Magic 2015
+ - [x] Khans of Tarkir
+ - [x] Fate Reforged
+ - [x] Dragons of Tarkir
+ - [x] Magic Origins
+ - [x] Battle for Zendikar
+ - [x] Oath of the Gatewatch
+ - [x] Shadows over Innistrad
+ - [x] Eldrich Moon
+ - [x] Kaladesh
+ - [x] Aether Revolt
+ - [x] Amonkhet
+ - [x] Hour of Devastation
+ - [x] Ixalan
+ - [x] Rivals of Ixalan
+ - [x] Dominaria
+ - [x] Core Set 2019
+ - [x] Guilds of Ravnica
+ - [x] Ravnica Allegiance
+ - [x] War of the Spark
+ - [x] Core Set 2020
+ - [x] Throne of Eldraine
+ - [x] Theros Beyond Death
+ - [x] Ikoria: Lair of Behemoths
+ - [x] Core Set 2021
+ - [x] Zendikar Rising
+ - [x] Kaldheim
+ - [x] Strixhaven: School of Mages
+ - [x] Adventures in the Forgotten Realms
+ - [x] Innistrad: Midnight Hunt
+ - [x] Innistrad: Crimson Vow
+ - [x] Kamigawa: Neon Dynasty
+ - [x] Streets of New Capenna
