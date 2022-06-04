@@ -4,3 +4,24 @@
  - [x] Weatherlight
  - [x] Tempest
  - [x] Stronghold
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
+ - [ ] A
