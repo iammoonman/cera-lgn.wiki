@@ -103,15 +103,15 @@
  - [ ] Conspiracy
  - [ ] Conspiracy: Take the Crown
  - [ ] Battlebond
- - [ ] Modern Horizons
+ - [x] Modern Horizons
  - [ ] Jumpstart
  - [ ] Commander Legends
- - [ ] Modern Horizons 2
+ - [x] Modern Horizons 2
  - [ ] Innistrad: Double Feature
  - [ ] Commander Legends: Battle for Baldur's Gate
- - [ ] Modern Masters
+ - [x] Modern Masters
  - [ ] Modern Masters 2015
- - [ ] Eternal Masters
+ - [x] Eternal Masters
  - [ ] Modern Masters 2017
  - [ ] Iconic Masters
  - [ ] Masters 25
