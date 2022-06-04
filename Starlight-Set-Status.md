@@ -1,5 +1,11 @@
+## Overview
+This page contains information on the status of each official set.  
+If a set is using the V2 file structure, it will have ``V2`` next to it. Same for ``V3``.  
+``BRANCHED`` means that the set is in the process of being created or researched under an open Pull Request, and is not available for packs.  
+``INACCURATE`` means that some or all of a set's common or uncommon sheets are constructed at random or with unverified information, but the set is still available for packs.  
+``COMPLETE`` means that all of the set's sheet information is known, including rare sheets.
 # Standard
- | Set | V2 Status | V3 Status | File Status |
+ | Set | V2 | V3 | File Status |
  | :----- | :--: | :--: | :--: |
  | Mirage | V2 |  | |
  | Visions | V2 |  | |
@@ -31,7 +37,7 @@
  | Fifth Dawn | | | |
  | Champions of Kamigawa | | | |
  | Betrayers of Kamigawa | | | |
- | Saviors of Kamigawa | | | |
+ | Saviors of Kamigawa | | V3 | BRANCHED |
  | Ninth Edition | | | |
  | Ravnica: City of Guilds | | | |
  | Guildpact | | | |
