@@ -114,7 +114,7 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Battlebond | | |
  | Modern Horizons | V2 |  |
  | Jumpstart | | |
- | Commander Legends | | |
+ | Commander Legends | | V3 | BRANCHED |
  | Modern Horizons 2 | V2 |  |
  | Innistrad: Double Feature | | |
  | Commander Legends: Battle for Baldur's Gate | | |
