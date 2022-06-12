@@ -5,6 +5,8 @@ I'll try to keep this updated with information on how to use and contribute to t
 ## Starlight / packcreator
 
 The packcreator project is cera's inception. I wanted to create a faster and more efficient way of generating packs for The Rat Zone's drafts, and it was a good excuse to keep my python skills fresh.  
+
+### Making a pack
 The pack creation script opens a V2 or V3 json file and parses its contents. The file structures are explained in the respective wiki pages. Then, it takes a given number of cards from each given sheet to create the pack. The number of cards to take is specified in a few places depending on whether the file is in the V2 or V3 format. Cards are denoted as their collector number and set code, for example ``[ "1", "afr" ]`` is ``+2 Mace``.  
 Think of a slot like a few buckets of cards. The program looks at the ``ABCD`` for that slot, or the ``struct`` for the slot, and takes that many cards out of each bucket to put into the pack. To keep a pack consistent, sheets are mutually exclusive for which cards they can contain.
 
