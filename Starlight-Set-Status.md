@@ -12,7 +12,7 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Weatherlight | V2 |  | INACCURATE |
  | Tempest | V2 |  | INACCURATE |
  | Stronghold | V2 |  | INACCURATE |
- | Exodus | | | |
+ | Exodus | | V3 | BRANCHED |
  | Urza's Saga | | | |
  | Urza's Legacy | | | |
  | Sixth Edition | | | |
