@@ -87,7 +87,7 @@ Sheets are lists of card data in either the form of a list, where the first entr
 
 ### Duplicate Control
 
-When the alg chooses cards, it will select ```"per_pack_count"``` cards from a pre-generated set of numbers of range ```( 0 - max_sheet_length )```. This index is used to choose cards from the ```"r"``` slot's sheets as it adds cards to the pack. The indexes are chosen to prevent the same index from coming up more than once or twice when generating multiple packs at the same time.
+When the alg chooses cards, it will select ```per_pack_count``` cards from a pre-generated set of numbers of range ```( 0 - max_sheet_length )```. This index is used to choose cards from the ```"r"``` slot's sheets as it adds cards to the pack. The indexes are chosen to prevent the same index from coming up more than once or twice when generating multiple packs at the same time.
 
 ### Sequenced
 
