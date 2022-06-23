@@ -131,4 +131,4 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Set | V2 Status | V3 Status | File Status |
  | :----- | :--: | :--: | :--: |
  | FUN | V2 | | |
- | Pauper Masters |  | V3 | BRANCHED |
+ | Pauper Masters |  | V3 | |
