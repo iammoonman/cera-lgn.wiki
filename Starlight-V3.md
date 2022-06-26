@@ -120,4 +120,6 @@ To add or edit a set in this project:
 
         - There is no problem with making stuff up in your custom set file, except in the case of files representing official Magic sets.
 
-    - What makes your new set great, if you're making a new set.
+    - What makes your new set great, if you're making a new set.  
+
+Check out other branches for examples of formatting and set file construction.
