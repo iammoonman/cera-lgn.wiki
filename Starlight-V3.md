@@ -1,5 +1,5 @@
 # V3 Set File Structure
-The V3 Set file contains all the instructions needed to generate packs. 
+The V3 Set file contains all the instructions needed to generate packs. By following this outline, your set file should look something like [this](https://github.com/iammoonman/cera/blob/main/packcreator/sj3/afr.json).
 
 ## Root Structure
 The V3 structure has five root entries. The ``default_set``, ``full_name``, ``distros``, ``slots``, and the ``flag_data``.
