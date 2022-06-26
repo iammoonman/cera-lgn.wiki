@@ -37,7 +37,10 @@ There can be as many or as few distros as necessary. Usually, a set will have on
 Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than to keep semantic track of how many cards should be in a pack.
 
 ### Drops
-Each object in this list reduces the cards taken from given sheet in the given slot by 1.
+For each slot ``key`` in the outer drops object, it chooses one of the items in the list based on its ``freq``. Then, it subtracts ``count`` from the number of cards taken from the sheet with that ``key``.
+```
+[key: str]: [ {"key": str, "count": int, "freq": float} ]
+```
 
 ### Freq
 How often this distro is chosen, relative to others. To make it easy, make sure the sum of this field across all distros equals 1.
