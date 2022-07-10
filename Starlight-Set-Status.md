@@ -88,7 +88,7 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Hour of Devastation | V2 |  | |
  | Ixalan | V2 |  | |
  | Rivals of Ixalan | V2 |  | |
- | Dominaria | V2 |  | |
+ | Dominaria | V2 | V3 | |
  | Core Set 2019 | V2 |  | |
  | Guilds of Ravnica | V2 |  | |
  | Ravnica Allegiance | V2 |  | |
