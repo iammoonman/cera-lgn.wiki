@@ -32,4 +32,16 @@ The draft class is a controlled Swiss system, where winners play winners and los
 
 The tourney class is a single or double elimination seeded tournament bracket.
 
+## Smokespew / cardgetter
+
+The cardgetter project is inspired by the Scryfall Discord bot, and aims to be more extensible, flexible, and descriptive, as well as extend its data sources beyond just cards.
+
+## Flamewave / webimporter
+
+The webimporter project contains the ways that CERA interacts with external web projects such as CubeCobra or MTGADraft.tk. CERA is not affiliated or endorsed by any of those projects.
+
+## Stonewood / pagessite
+
+The pagessite refers to a Svelte project which compiles to the statically hosted GitHub Pages site for the CERA repository. It will replace the-rat-zone.click as a way to display event and player statistics, as well as host web based tools for the other projects in this repo.
+
 ## Future features
