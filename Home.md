@@ -7,17 +7,19 @@ I'll try to keep this updated with information on how to use and contribute to t
 The packcreator project is cera's inception. I wanted to create a faster and more efficient way of generating packs for The Rat Zone's drafts, and it was a good excuse to keep my python skills fresh.  
 
 ### Making a pack
-The pack creation script opens a V2 or V3 json file and parses its contents. The file structures are explained in the respective wiki pages. Then, it takes a given number of cards from each given sheet to create the pack. The number of cards to take is specified in a few places depending on whether the file is in the V2 or V3 format. Cards are denoted as their collector number and set code, for example ``[ "1", "afr" ]`` is ``+2 Mace``.  
-Think of a slot like a few buckets of cards. The program looks at the ``ABCD`` for that slot, or the ``struct`` for the slot, and takes that many cards out of each bucket to put into the pack. To keep a pack consistent, sheets are mutually exclusive for which cards they can contain, and often are mutually exclusive for what colors of cards they can contain to create color balance.
+The pack creation script opens a V2 or V3 json file and parses its contents. The file structures are explained in the respective wiki pages. Then, it takes a given number of cards from each given sheet to create the pack. Cards are denoted as their collector number and set code, for example ``[ "1", "afr" ]`` is ``+2 Mace`` from Adventures in the Forgotten Realms.  
+Think of a slot like a few buckets of cards. The bot looks at the first part of the file to see which buckets to take, then looks at that bucket's label to see how to take cards from it.  
+The distinction between V2 and V3 is almost invisible to the end packs, but are separated for convenience's sake.
 
 ### V2
 
-The first version of the pack generation algorithm was clunky and unmanageable, so V2 is the real first version. The V2 structure implies a lot about the structure of Magic packs, firstly that all the cards in the pack are from the same set. This caused a problem when Strixhaven: School of Mages was released, leading to plans for V3.  
+The first version of the pack generation algorithm was clunky and unmanageable, so V2 is the real first version. The V2 structure implies a lot about the structure of Magic packs, most importantly that all the cards in the pack are from the same set. This caused a problem when Strixhaven: School of Mages was released, leading to plans for V3.  
 Sets with files under this umbrella are contained in packcreator/setjson. I'd rather not make any more of these, now that V3 is ready.
 
 ### V3
 
-The third version of the pack generation algorithm is boilerplate heavy but consistent. Most fields are explicitly named to prevent confusion and help human readability, which had been a goal for V2. V3 supports individual and generalized set fields, an aggressive duplicate rare prevention system, and pushes the generalizations for each sheet to their limits.  
+In V3, most fields are explicitly named to prevent confusion and help human readability, expanding greatly on V2. V3 supports individual and generalized set fields, an aggressive duplicate rare prevention system, and pushes the generalizations for each sheet to their limits.  
+Another goal with V3 is building more tools around the format, including a P1P1 image display and GUI forms to build the files rather than just by typing.  
 Sets with files under this umbrella are contained in packcreator/sj3.
 
 ## Glintwing / drafthandler
