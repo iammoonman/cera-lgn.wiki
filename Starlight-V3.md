@@ -49,12 +49,14 @@ Keep in mind that the slot determines how many cards are added to the pack, not 
 	"freq": float
 }
 ```
+![AFR DISTROS](https://cdn.discordapp.com/attachments/874299329412747324/1013550550844981259/unknown.png)
 
 ### Slots
 Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than to keep semantic track of how many cards should be in a pack.
 
 ### Drops
-For each slot ``key`` in the outer drops object, it chooses one of the items in the list based on its ``freq``. Then, it subtracts ``count`` from the number of cards taken from the sheet with that ``key``.
+For each slot ``key`` in the outer drops object, it chooses one of the items in the list based on its ``freq``. Then, it subtracts ``count`` from the number of cards taken from the sheet with that ``key``.  
+In the image above, Adventures in the Forgotten Realms has one potential drop to make room for the ``"f"`` slot's card. It will take one fewer card when choosing cards from the ``"c"`` slot's ``"b"`` sheet. The other distro does not have any drops.
 ```
 [key: str]: [ {"key": str, "count": int, "freq": float} ]
 ```
