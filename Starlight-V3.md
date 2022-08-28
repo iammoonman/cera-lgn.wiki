@@ -52,7 +52,8 @@ Keep in mind that the slot determines how many cards are added to the pack, not 
 ![AFR DISTROS](https://cdn.discordapp.com/attachments/874299329412747324/1013550550844981259/unknown.png)
 
 ### Slots
-Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than to keep semantic track of how many cards should be in a pack.
+Each key calls that slot to add one of its options to the pack. The order of the keys matters for the ending order of the cards in the pack. The numbers in this field have no meaning other than for humans to keep track of how many cards should be in a pack.  
+In the image above, Adventures in the Forgotten Realms takes cards from the ``"c"``, ``"u"``, and ``"r"`` slots, and 33% of the time also takes cards from the ``"f"`` slot.
 
 ### Drops
 For each slot ``key`` in the outer drops object, it chooses one of the items in the list based on its ``freq``. Then, it subtracts ``count`` from the number of cards taken from the sheet with that ``key``.  
