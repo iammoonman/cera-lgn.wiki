@@ -1,6 +1,6 @@
 # V3 Set File Structure
 The V3 Set file contains all the instructions needed to generate packs. By following this outline, your set file should look something like [this](https://github.com/iammoonman/cera/blob/main/packcreator/sj3/afr.json).  
-  
+## How The Bot Makes Packs
 The bot makes a pack by reading sequences of card identifiers from the sheets that the file provides. Check out the two images below.  
 The first image shows a pack of Adventures in the Forgotten Realms, with collector numbers overtop the art of the common cards.  
 ![PACK](https://cdn.discordapp.com/attachments/874299329412747324/1013538892634411029/pack.png)  
