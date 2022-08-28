@@ -22,6 +22,12 @@ In V3, most fields are explicitly named to prevent confusion and help human read
 Another goal with V3 is building more tools around the format, including a P1P1 image display and GUI forms to build the files rather than just by typing.  
 Sets with files under this umbrella are contained in packcreator/sj3.
 
+### Why not just choose cards randomly from the set?  
+
+First of all, real packs don't work that way. Print sheets are used to balance packs around colors and power levels. All packs always contain all five colors, at least one creature, etc. There are some other fine-tuned controls that real packs use, but we probably won't go that deep. Using print sheet to choose cards makes the resulting packs reliable and balanced.  
+
+Secondly, some packs have structural restrictions, such as Dominaria (2018) containing at least one Legendary permanent in each pack. This is far more difficult to achieve randomly.  
+
 ## Glintwing / drafthandler
 
 The drafthandler project was born from Discord's interactions system, featuring buttons and select menus. Its file formats are built with the [companion website](http://the-rat-zone.xyz) in mind. This project uses pycord as a wrapper to interface with Discord's API.
