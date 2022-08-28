@@ -1,5 +1,20 @@
 # V3 Set File Structure
-The V3 Set file contains all the instructions needed to generate packs. By following this outline, your set file should look something like [this](https://github.com/iammoonman/cera/blob/main/packcreator/sj3/afr.json).
+The V3 Set file contains all the instructions needed to generate packs. By following this outline, your set file should look something like [this](https://github.com/iammoonman/cera/blob/main/packcreator/sj3/afr.json).  
+  
+The bot makes a pack by reading sequences of card identifiers from the sheets that the file provides. Check out the two images below.  
+The first image shows a pack of Adventures in the Forgotten Realms, with collector numbers overtop the art of the common cards.  
+![PACK](https://cdn.discordapp.com/attachments/874299329412747324/1013538892634411029/pack.png)  
+The second image is taken from the V3 file for Adventures in the Forgotten Realms. It shows the "c" slot. You can see that the highlighted numbers also show up in the pack.  
+![SHEET](https://cdn.discordapp.com/attachments/874299329412747324/1013538892978323569/sheet.png)  
+At the top of the file, the highlighted block contains some identifiers. There's a little bit of syntax there, but look for ``"a": 2``. Observe that the pack contains ``2`` cards from the sheet labelled ``"a"``, and similarly for ``"b"`` and ``"c"``. That information is contained within an ``"option"``, which has a weighted chance AKA ``"freq"`` of being chosen alongside the other two possible outlines for the slot.  
+
+The uncommons and rares are outlined in the same way, just not shown in this example. Keep in mind that there is no special distinction between slots. The label is to help humans stay organized, since we know that ``"c"`` stands for common, ``"u"`` for uncommon, etc.  
+*(For slots with few cards added to the pack, such as the rare slot, use the ``"duplicate_control"`` flag described further down this page.)*  
+
+In summary,
+1. We create a long list of card collector numbers.
+1. Then, we identify how many cards to take from that list.
+1. Finally, the bot takes some cards from the list and puts them into the output pack.  
 
 ## Root Structure
 The V3 structure has five root entries. The ``default_set``, ``full_name``, ``distros``, ``slots``, and the ``flag_data``.
@@ -17,9 +32,11 @@ The V3 structure has five root entries. The ``default_set``, ``full_name``, ``di
 ```
 
 ## Distro Structure
-A distro sets out the structure of the slots called to add cards to the pack. One of them is chosen from this list for each pack.
+A distro identifies the slots called to add cards to the pack. One of them is chosen from this list for each pack.
 
-There can be as many or as few distros as necessary. Usually, a set will have one distro for a pack with no foils, and one for a pack with a foil.
+There can be as many or as few distros as necessary. Usually, a set will have one distro for a pack with no foils, and one for a pack with a foil.  
+
+Keep in mind that the slot determines how many cards are added to the pack, not the number in the distro. The numbers here are for error checking.
 
 ```
 {
