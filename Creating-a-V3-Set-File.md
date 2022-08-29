@@ -5,6 +5,14 @@ There are a few ways to make a new set file.
 1. Grab the [v3 template file](https://github.com/iammoonman/cera/blob/main/packcreator/set_template.json) and edit the structure as you please, then fill the print sheets.
 1. Build out the structure using this repo's [GitHub Pages site](https://iammoonman.github.io/cera/).
 
+Whichever method you choose, save the result as a ``xxx.json`` file, where the ``xxx`` is a unique set code for your set. JSON files are particular about formatting, so use an online checker or just try opening the file in a web browser to find any syntax errors. Note that this won't solve any issues with the particulars of the V3 format.  
+
+Once your file is ready, use the ``/v3_upload`` command in the Discord server and upload your file. The bot will attempt to create packs based on that file, and try to return information if there are errors. Each time you use the command, you'll have to upload your file again; the bot won't save it for you. 
+
+If that doesn't throw any errors, open the returned file in Tabletop Simulator and carefully check the packs for structural problems. 
+
+Finally, submit the completed V3 file to Moon via DMs or through the instructions at the bottom of this wiki page.
+
 ## Recreating an official set
 This is a long and tedious process of analysis and careful design. If you're brave enough, take a look at the [set status](https://github.com/iammoonman/cera/wiki/Starlight-Set-Status) page on the wiki to see what sets aren't done yet, and pick your favorite.   
 
