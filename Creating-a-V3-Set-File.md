@@ -19,12 +19,12 @@ This is a long and tedious process of analysis and careful design. If you're bra
 The structure of an official set normally stays the same and can be copied from previous sets with minimal changes. More complicated requirements can usually be achieved with clever manipulation of slot options. For example, recreating Dominaria's legendary slot involved combining the rare and uncommon print sheets into one slot.  
 
 Print sheet information is available in two ways; shown on the internet in forums or on [The Collation Project](https://www.lethe.xyz/mtg/collation/), or derived from pack openings. If you're going to derive sheet structure from pack openings, get ready to type a lot.
-1. In a Google Sheets or Excel spreadsheet, mark down exactly what cards appeared where in the pack, in the exact same order. Most packs show commons first, then uncommons, then rares. Whether you go forward or backward, keep it consistent.
+1. Transcribe booster pack openings of your set. In a Google Sheets or Excel spreadsheet, mark down exactly what cards appeared where in the pack, in the exact same order. Most packs show commons first, then uncommons, then rares. Whether you go forward or backward, keep it consistent. Also keep track of your sources so you don't do the same one twice.
 1. Take a good look at the packs and find consecutive sequences of cards. These sequences will repeat in roughly the same location in each pack.
 1. Combine the data to form complete sequences, which will be that print sheet. Keep in mind that print sheets often contain more than one copy of the same card, but sheets are mutually exclusive.
 1. Take those print sheets and convert them to collector numbers and put them into your V3 file in exactly that order.
 
-Reconstructing the common sheets may require transcribing as many as 60 packs. Doing the same for uncommons could take as many as 100. Reconstructing the rare sheet is nigh impossible, and don't bother doing the foil sheets. For rares and foils, shuffle all of that rarity cards into their own sheets and control for rarity in that slot.
+Reconstructing the common sheets may require transcribing as many as 60 packs. Doing the same for uncommons could take as many as 100. Reconstructing the rare sheet is nigh impossible, and don't bother doing the foil sheets. For rares and foils, shuffle all of that rarity cards into their own sheets and control for rarity in that slot.  
 
 # Contributing
 
