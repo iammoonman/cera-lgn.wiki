@@ -14,7 +14,7 @@ If that doesn't throw any errors, open the returned file in Tabletop Simulator a
 Finally, submit the completed V3 file to Moon via DMs or through the instructions at the bottom of this wiki page.
 
 ## Recreating an official set
-This is a long and tedious process of analysis and careful design. If you're brave enough, take a look at the [set status](https://github.com/iammoonman/cera/wiki/Starlight-Set-Status) page on the wiki to see what sets aren't done yet, and pick your favorite.   
+This is a long and tedious process of analysis and careful design. If you're brave enough, take a look at the [set status](https://github.com/iammoonman/cera/wiki/Starlight-Set-Status) page on the wiki to see what sets aren't done yet, and pick your favorite. Let Moon know what set you're doing so that he can update the wiki page, or see if you can't work together with someone.   
 
 The structure of an official set normally stays the same and can be copied from previous sets with minimal changes. More complicated requirements can usually be achieved with clever manipulation of slot options. For example, recreating Dominaria's legendary slot involved combining the rare and uncommon print sheets into one slot.  
 
