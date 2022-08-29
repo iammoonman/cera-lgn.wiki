@@ -115,31 +115,3 @@ When the alg chooses cards, it will select ```per_pack_count``` cards from a pre
 ### Sequenced
 
 This flag is in development. It will provide ways to control the order of chosen options as they appear in a booster box.
-
-# New sets
-
-To add or edit a set in this project:
-
-1. Open a pull request to this repo.
-    - Use the name ``starlight/<set_code>``, replacing ``<set_code>`` with an acronym for the set.
-        - When making a custom set, be sure that the code doesn't overlap with another set and is future proof against official sets.
-
-    - Use the set_template_3.json file and this wiki page as guides.
-
-    - Check out this repo's [GitHub Pages site](https://iammoonman.github.io/cera/) for a GUI to visualize your sheets.
-
-    - Put the new or edited file in the packcreator/sj3 folder.
-
-    - Make no other changes to the repo.
-
-2. In the PR, describe the following:
-
-    - What set or part of a set you're editing or adding.
-
-    - The sources for each individual sheet and any pack information, including yourself if you made some parts up.  
-
-        - There is no problem with making stuff up in your custom set file, except in the case of files representing official Magic sets.
-
-    - What makes your new set great, if you're making a new set.  
-
-Check out other branches for examples of formatting and set file construction.
