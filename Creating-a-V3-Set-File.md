@@ -26,6 +26,8 @@ Print sheet information is available in two ways; shown on the internet in forum
 
 Reconstructing the common sheets may require transcribing as many as 60 packs. Doing the same for uncommons could take as many as 100. Reconstructing the rare sheet is nigh impossible, and don't bother doing the foil sheets. For rares and foils, shuffle all of that rarity cards into their own sheets and control for rarity in that slot.  
 
+If you cannot recreate the sheet reliably, just randomize it as best as you can. Note that same-colored cards of the same rarity don't sit next to each other in the sheet, and we can ensure that using the GitHub Pages site.  ![URZAS LEGACY](https://cdn.discordapp.com/attachments/874299329412747324/1015284788623585350/unknown.png)
+
 # Contributing
 
 To add or edit a set in this project, you can DM me your set file on Discord, or:
