@@ -20,7 +20,9 @@ Once all players are joined, the host may click ``BEGIN``.
 The bot will post each set of pairings in its message embed.  
 Once players play their matches, they can click into the select menu to report which games they won. Either player may report their games.  
 Again, dropping players may click ``DROP``. If a player did not drop before the round started but does not play their games, their opponent may select the ``LATE BYE`` option. **The LATE BYE option is irreversible.** Select that option as late as possible.  
+The host may use the bottom select menu to manually toggle a player's drop status if they are unavailable.  
 Once all results are reported, the host can click the ``NEXT`` button to advance to the next round. It is recommended that the host do a final verbal check with each player to ensure that results are accurate.  
+If the host wants to cut the draft short without playing any more rounds, they can use the ``TRIM`` button. **The TRIM button is irreversible.** This will cause the current round to become the final round.  
 ![in game view](https://cdn.discordapp.com/attachments/874299329412747324/1016358226725449788/unknown.png)
 
 ## Ending the event
