@@ -26,5 +26,5 @@ Once all results are reported, the host can click the ``NEXT`` button to advance
 ## Ending the event
 After the chosen number of rounds are all completed, the bot will end the event automatically.  
 The final message will contain each player's final scores and other statistics.  
-The draft events will be added to the site periodically.  
+The draft's JSON representation will be printed to console, and saved as a JSON file to disk.  
 ![final screen](https://cdn.discordapp.com/attachments/874299329412747324/1016359106279383050/unknown.png)
