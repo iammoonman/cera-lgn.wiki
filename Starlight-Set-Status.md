@@ -17,9 +17,9 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Urza's Legacy | | V3 | |
  | Sixth Edition | | | |
  | Urza's Destiny | V2 |  | |
- | Mercadian Masques | | | |
- | Nemesis | | | |
- | Prophecy | | | |
+ | Mercadian Masques | |V3| |
+ | Nemesis | |V3| |
+ | Prophecy | |V3| |
  | Invasion | | | |
  | Planeshift | | | |
  | Seventh Edition | | | |
@@ -54,9 +54,9 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Conflux | | | |
  | Alara Reborn | | | |
  | Magic 2010 | | | |
- | Zendikar | | | |
+ | Zendikar | |V3| |
  | Worldwake | | | |
- | Rise of the Eldrazi | | | |
+ | Rise of the Eldrazi |V2| | |
  | Magic 2011 | | | |
  | Scars of Mirrodin | | | |
  | Mirrodin Besieged | | | |
