@@ -54,7 +54,7 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Conflux | | | |
  | Alara Reborn | | | |
  | Magic 2010 | | | |
- | Zendikar | |V3| |
+ | Zendikar | |V3|COMPLETE|
  | Worldwake | | | |
  | Rise of the Eldrazi |V2| | |
  | Magic 2011 | | | |
