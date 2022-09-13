@@ -18,7 +18,13 @@ This is a long and tedious process of analysis and careful design. If you're bra
 
 The structure of an official set normally stays the same and can be copied from previous sets with minimal changes. More complicated requirements can usually be achieved with clever manipulation of slot options. For example, recreating Dominaria's legendary slot involved combining the rare and uncommon print sheets into one slot.  
 
-Print sheet information is available in two ways; shown on the internet in forums or on [The Collation Project](https://www.lethe.xyz/mtg/collation/), or derived from pack openings. If you're going to derive sheet structure from pack openings, get ready to type a lot.
+Print sheet information is available in two ways; shown on the internet in forums or on [The Collation Project](https://www.lethe.xyz/mtg/collation/), or derived from pack openings.  
+
+On any of The Collation Project's pages, you'll see this chart. Most of the time, each of those sections, the commons, rare, and uncommons, will be one ``slot`` each in the V3 file. The anatomy also shows the ``distro``s that can appear in the pack, generally whether or not the pack has a foil card. 
+![anatomy](https://cdn.discordapp.com/attachments/874299329412747324/1019379198705553509/unknown.png)  
+![sheet](https://cdn.discordapp.com/attachments/874299329412747324/1019379199057866895/unknown.png)  
+
+If you're going to derive sheet structure from pack openings, get ready to type a lot.
 1. Transcribe booster pack openings of your set. In a Google Sheets or Excel spreadsheet, mark down exactly what cards appeared where in the pack, in the exact same order. Most packs show commons first, then uncommons, then rares. Whether you go forward or backward, keep it consistent. Also keep track of your sources so you don't do the same one twice.
 1. Take a good look at the packs and find consecutive sequences of cards. These sequences will repeat in roughly the same location in each pack.
 1. Combine the data to form complete sequences, which will be that print sheet. Keep in mind that print sheets often contain more than one copy of the same card, but sheets are mutually exclusive.
