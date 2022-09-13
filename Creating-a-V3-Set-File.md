@@ -20,7 +20,7 @@ The structure of an official set normally stays the same and can be copied from 
 
 Print sheet information is available in two ways; shown on the internet in forums or on [The Collation Project](https://www.lethe.xyz/mtg/collation/), or derived from pack openings.  
 
-On any of The Collation Project's pages, you'll see this chart. Most of the time, each of those sections, the commons, rare, and uncommons, will be one ``slot`` each in the V3 file. The anatomy also shows the ``distro``s that can appear in the pack, generally whether or not the pack has a foil card. 
+On any of The Collation Project's pages, you'll see this chart. Most of the time, each of those sections, the commons, rare, and uncommons, will be one ``slot`` each in the V3 file. The anatomy also shows the ``distro``s that can appear in the pack, generally whether or not the pack has a foil card. Further down, it may or may not also show the specific ``struct``s for the appearance of common or uncommon cards from their respective sheets.  
 ![anatomy](https://cdn.discordapp.com/attachments/874299329412747324/1019379198705553509/unknown.png)  
 ![sheet](https://cdn.discordapp.com/attachments/874299329412747324/1019379199057866895/unknown.png)  
 
