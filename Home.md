@@ -26,7 +26,7 @@ The cardgetter project is inspired by the Scryfall Discord bot, but aims to be m
 
 ### Commands
 
-``/sc_search``
+``/sc_search`` acts like the search bar from Scryfall and paginates the response.
 
 ## Flamewave / webimporter
 
