@@ -20,14 +20,14 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Mercadian Masques | |V3| |
  | Nemesis | |V3| |
  | Prophecy | |V3| |
- | Invasion | | | |
- | Planeshift | | | |
+ | Invasion | |V3| INACCURATE |
+ | Planeshift | |V3| INACCURATE |
  | Seventh Edition | | | |
- | Apocalypse | | | |
- | Odyssey | | | |
- | Torment | | | |
- | Judgement | | | |
- | Onslaught | | | |
+ | Apocalypse | |V3| INACCURATE |
+ | Odyssey | |V3| INACCURATE |
+ | Torment | |V3| INACCURATE |
+ | Judgement | |V3| INACCURATE |
+ | Onslaught | |V3| |
  | Legions | | | |
  | Scourge | | | |
  | Eighth Edition | | | |
