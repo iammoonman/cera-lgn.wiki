@@ -27,7 +27,7 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Odyssey | |V3| INACCURATE |
  | Torment | |V3| INACCURATE |
  | Judgement | |V3| INACCURATE |
- | Onslaught | |V3| INACCURATE|
+ | Onslaught | || |
  | Legions | | | |
  | Scourge | | | |
  | Eighth Edition | | | |
