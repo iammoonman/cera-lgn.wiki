@@ -58,8 +58,8 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Worldwake | | | |
  | Rise of the Eldrazi |V2| | |
  | Magic 2011 | | | |
- | Scars of Mirrodin | | | |
- | Mirrodin Besieged | | | |
+ | Scars of Mirrodin | |V3|COMPLETE|
+ | Mirrodin Besieged | |V3|COMPLETE|
  | New Phyrexia | | | |
  | Magic 2012 | | | |
  | Innistrad | | | |
