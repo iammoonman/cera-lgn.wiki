@@ -26,7 +26,8 @@ The cardgetter project is inspired by the Scryfall Discord bot, but aims to be m
 
 ### Commands
 
-``/sc_search`` acts like the search bar from Scryfall and paginates the response.
+``/sc_search`` acts like the search bar from Scryfall and paginates the response.  
+``/sw_card`` puts a card display on the website, and has four required fields. ``title`` is not the name of the card, and instead refers to the title of the display. You may display several copies of a card with different titles to distinguish them. ``set`` and ``cn`` are for the set code and collector number of the card to display, and should be exact. Finally, ``description`` is a text blurb that will appear as a tooltip on the display.
 
 ## Flamewave / webimporter
 
