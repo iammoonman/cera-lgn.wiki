@@ -62,10 +62,10 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Mirrodin Besieged | |V3|COMPLETE|
  | New Phyrexia | | | |
  | Magic 2012 | | | |
- | Innistrad | | | |
+ | Innistrad | | V3 | |
  | Dark Ascension | V2 |  | |
- | Avacyn Restored | | | |
- | Magic 2013 | | | |
+ | Avacyn Restored | | V3 | |
+ | Magic 2013 | | V3 | |
  | Return to Ravnica | V2 |  | |
  | Gatecrash | V2 |  | |
  | Dragon's Maze | V2 |  | |
@@ -123,7 +123,7 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Eternal Masters | V2 |  |
  | Modern Masters 2017 | | |
  | Iconic Masters | | |
- | Masters 25 | | |
+ | Masters 25 | | V3 | |
  | Ultimate Masters | | |
  | Mystery Booster | | |
  | Double Masters | | |
@@ -131,4 +131,6 @@ If a set is using the V2 file structure, it will have ``V2`` next to it. Same fo
  | Set | V2 Status | V3 Status | File Status |
  | :----- | :--: | :--: | :--: |
  | FUN | V2 | | |
+ | FUN 2022 | | V3 | |
  | Pauper Masters |  | V3 | |
+ | Blood Like Rivers |  | V3 | |
