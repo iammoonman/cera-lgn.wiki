@@ -41,7 +41,7 @@ The webimporter project contains the ways that CERA interacts with external web 
 
 ## Stonewood / pagessite
 
-The pagessite refers to a Svelte project which compiles to the statically hosted GitHub Pages site for the CERA repository. It will replace the-rat-zone.click as a way to display event and player statistics, as well as host web based tools for the other projects in this repo.  
+The pagessite refers to a Svelte project which compiles to the statically hosted GitHub Pages site for the CERA repository. It displays event and player statistics, as well as host web based tools for the other projects in this repo.  
 
 ## Dawnglare / draftscript
 
