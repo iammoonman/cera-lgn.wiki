@@ -45,4 +45,8 @@ The pagessite refers to a Svelte project which compiles to the statically hosted
 
 ## Dawnglare / draftscript
 
-This project contains scripts and objects related to the [drafting script](https://steamcommunity.com/sharedfiles/filedetails/?id=2903612377).
+This project contains scripts and objects related to the [drafting script](https://steamcommunity.com/sharedfiles/filedetails/?id=2903612377).  
+
+## Frostwind / ttpencoder  
+  
+This project will be a Tabletop Playground version of Tipsy Hobbit & Amuzet's encoder module from Tabletop Simulator, with as much feature parity as possible. It may also include additional features, given the different structure of Tabletop Playground modules.
