@@ -1,9 +1,8 @@
 # Creating a V3 Set File
 
 There are a few ways to make a new set file.  
-1. Most official sets follow a similar skeleton, so take a file from the [sj3 folder](https://github.com/iammoonman/cera/tree/main/packcreator/sj3) and just replace the print sheets with the cards from your set.
-1. Grab the [v3 template file](https://github.com/iammoonman/cera/blob/main/packcreator/set_template.json) and edit the structure as you please, then fill the print sheets.
-1. Build out the structure using this repo's [GitHub Pages site](https://iammoonman.github.io/cera/).
+1. Most official sets follow a similar skeleton, so take a file from the [v3 folder](https://github.com/iammoonman/cera-lgn/tree/main/starlight/v3) and just replace the print sheets with the cards from your set.
+1. Grab the [v3 template file](https://github.com/iammoonman/cera-lgn/blob/main/starlight/v3_template.json) and edit the structure as you please, then fill the print sheets.
 
 Whichever method you choose, save the result as a ``xxx.json`` file, where the ``xxx`` is a unique set code for your set. JSON files are particular about formatting, so use an online checker or just try opening the file in a web browser to find any syntax errors. Note that this won't solve any issues with the particulars of the V3 format.  
 
@@ -14,7 +13,7 @@ If that doesn't throw any errors, open the returned file in Tabletop Simulator a
 Finally, submit the completed V3 file to Moon via DMs or through the instructions at the bottom of this wiki page.
 
 ## Recreating an official set
-This is a long and tedious process of analysis and careful design. If you're brave enough, take a look at the [set status](https://github.com/iammoonman/cera/wiki/Starlight-Set-Status) page on the wiki to see what sets aren't done yet, and pick your favorite. Let Moon know what set you're doing so that he can update the wiki page, or see if you can't work together with someone.   
+This is a long and tedious process of analysis and careful design. If you're brave enough, take a look at the [set status](https://github.com/iammoonman/cera-lgn/wiki/Starlight-Set-Status) page on the wiki to see what sets aren't done yet, and pick your favorite. Let Moon know what set you're doing so that he can update the wiki page, or see if you can't work together with someone.   
 
 The structure of an official set normally stays the same and can be copied from previous sets with minimal changes. More complicated requirements can usually be achieved with clever manipulation of slot options. For example, recreating Dominaria's legendary slot involved combining the rare and uncommon print sheets into one slot.  
 
@@ -44,11 +43,9 @@ To add or edit a set in this project, you can DM me your set file on Discord, or
     - Use the name ``starlight/<set_code>``, replacing ``<set_code>`` with an acronym for the set.
         - When making a custom set, be sure that the code doesn't overlap with another set and is future proof against official sets.
 
-    - Use the set_template_3.json file and this wiki page as guides.
+    - Use the v3_template.json file and this wiki page as guides.
 
-    - Check out this repo's [GitHub Pages site](https://iammoonman.github.io/cera/) for a GUI to visualize your sheets.
-
-    - Put the new or edited file in the packcreator/sj3 folder.
+    - Put the new or edited file in the starlight/v3 folder.
 
     - Make no other changes to the repo.
 
