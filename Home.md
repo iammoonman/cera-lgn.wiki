@@ -5,9 +5,9 @@ I'll try to keep this updated with information on how to use and contribute to t
 ## Starlight
 
 ### Commands  
-``/v2_pack`` has three fields. The first is the ``set``; you can type the name of the set you want, but be sure to **click the option** in order to select the set from which you want packs. You can send the command now, or add a ``num``ber of packs, default 36, and select True in the ``lands`` option to get a lands pack included.  
-``/v3_pack`` is the same as ``/v2_pack``, but with a different array of options.  
-``/v3_p1p1`` loads a large image of all the cards in a set you choose, similar to ``/v2_pack``. Good for testing or having a discussion on what card you'd take from the pack.  
+``/v2_pack`` has three fields. The first is the ``set``; you can type the name of the set you want, but be sure to **click the option** in order to select the set from which you want packs. Add a ``num`` to request that many packs, default 36, and/or select True in the ``lands`` option to include a pack of basic lands, default False.  
+``/v3_pack`` is the same as ``/v2_pack``, but with a different list of sets.  
+``/v3_p1p1`` loads a collage of card images from a pack of a set you choose. Good for testing or having a discussion on what card you'd take from the pack.  
 ``/v3_upload`` is a bit more complicated. Upload a finished ``V3`` set file, and it'll make packs from that file just like ``/v2_pack``. It does not permanently add that file to the catalogue of available sets.   
 
 ### Making a pack
@@ -20,10 +20,6 @@ The drafthandler project was born from Discord's interactions system, featuring 
 ### Commands
 Visit [this page](https://github.com/iammoonman/cera-lgn/wiki/Glintwing-Usage-Guide) for a more detailed look at using Glintwing.
 
-### Commands
-
-``/sc_search`` acts like the search bar from Scryfall and paginates the response.  
-``/sw_card`` puts a card display on the website, and has four required fields. ``title`` is not the name of the card, and instead refers to the title of the display. You may display several copies of a card with different titles to distinguish them. ``set`` and ``cn`` are for the set code and collector number of the card to display, and should be exact. Finally, ``description`` is a text blurb that will appear as a tooltip on the display.
 
 ## Flamewave
 
@@ -32,8 +28,9 @@ The Flamewave module handles importing data from external sources for use in the
 ### Commands
 
 ``/cc_cube`` generates packs from a cube on CubeCobra using the cube's Cube ID, usually visible in its link. For ``https://cubecobra.com/cube/overview/6kb``, the Cube ID is ``6kb``.  
-``/cc_p1p1`` is just like ``/v3_p1p1``, but based on a cube from CubeCobra.
-``/tk_log`` takes in an draftmancer log file and returns a Tabletop Simulator save file with each player's cards separated out. Contact Moon for assistance. 
+``/cc_p1p1`` loads an image of a single pack from a cube from CubeCobra. It uses the default pack method, which can be changed on the CubeCobra page for the cube if you own it.  
+``/dm_log`` takes in an draftmancer log file and returns a Tabletop Simulator save file with each player's cards separated out. Contact Moon for assistance.  
+``/sc_search`` acts like the search bar from Scryfall and paginates the response.  
 
 ## Stonewood
 
