@@ -1,3 +1,5 @@
+# Flamewave
+
 After finishing the draft, click the Game Logs button, then click Download on the draft. It should give you a text file.  
 ![Buttons](https://cdn.discordapp.com/attachments/874299329412747324/1117591003537358848/image.png)  
   
