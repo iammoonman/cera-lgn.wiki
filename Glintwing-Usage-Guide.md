@@ -1,14 +1,12 @@
 # Glintwing
 ## Opening a draft event
 Use the command ``/draft`` while the bot is online. There are four options.  
-![open command](https://cdn.discordapp.com/attachments/874299329412747324/1016357241500213339/unknown.png)  
 ``title`` is the name of the draft event. This can be something like "Ravnica Chaos Draft" or "Fun Times on Thursday".  
-![title input](https://cdn.discordapp.com/attachments/874299329412747324/1016355891676717128/unknown.png)  
 ``tag`` categorizes your draft. If you want to add or remove your tag, message an admin on Discord.  
-![tag input](https://cdn.discordapp.com/attachments/874299329412747324/1016355964166881341/unknown.png)  
 ``desc`` is a short description of your draft. Use it to advertise, to talk about the special rules, whatever. Be brief.  
-![description input](https://cdn.discordapp.com/attachments/874299329412747324/1016356027161137212/unknown.png)  
-``rounds`` selects how many rounds you expect to play. A normal draft has three rounds, and is the default if you do not enter a number. 
+``rounds`` selects how many rounds you expect to play. A normal draft has three rounds, and is the default if you do not enter a number.  
+``cube_id`` allows you to link a CubeCobra cube to the draft using its short ID. This will be visible on Bloodrite, the website.  
+``set_code`` allows you to link a Magic set to the draft. For example, Mirage's code is ``mir``. This will be visible on Bloodrite, the website.
  
 ## Signing up
 Once the draft message is posted, any joining players should click the green ``JOIN`` button.  
